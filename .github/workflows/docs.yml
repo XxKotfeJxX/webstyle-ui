@@ -30,7 +30,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: pnpm install --frozen-lockfile
       - name: Build VitePress site
-        run: pnpm --filter @webstyle/docs build
+        run: pnpm turbo run build --filter=@webstyle/docs
         env:
           DOCS_BASE: /webstyle-ui/
       - uses: actions/upload-pages-artifact@v4
