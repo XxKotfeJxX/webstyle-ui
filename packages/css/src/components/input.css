@@ -1,0 +1,36 @@
+@layer library.components {
+  :where(.ui-field) {
+    display: grid;
+    gap: var(--ui-space-2);
+  }
+
+  :where(.ui-label) {
+    color: var(--ui-color-text);
+    font-size: 0.875rem;
+    font-weight: 650;
+  }
+
+  :where(.ui-input, .ui-textarea) {
+    background: var(--ui-input-background, var(--ui-color-surface));
+    border: 1px solid var(--ui-input-border, var(--ui-color-border));
+    border-radius: var(--ui-input-radius, var(--ui-radius-md));
+    color: var(--ui-color-text);
+    inline-size: 100%;
+    min-block-size: 2.75rem;
+    padding: var(--ui-space-3);
+  }
+
+  :where(.ui-input[data-variant="filled"], .ui-textarea[data-variant="filled"]) {
+    --ui-input-background: color-mix(in srgb, var(--ui-color-muted), transparent 90%);
+    --ui-input-border: transparent;
+  }
+
+  :where(.ui-field-message) {
+    color: var(--ui-color-muted);
+    font-size: 0.8125rem;
+  }
+
+  :where(.ui-field[data-invalid]) :where(.ui-input, .ui-textarea) {
+    --ui-input-border: var(--ui-color-danger);
+  }
+}

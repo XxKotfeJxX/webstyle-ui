@@ -1,0 +1,32 @@
+@layer library.tokens {
+  :root {
+    color-scheme: light;
+
+    --ui-color-primary: #6547e8;
+    --ui-color-primary-contrast: #fff;
+    --ui-color-background: #f8f9fc;
+    --ui-color-surface: #fff;
+    --ui-color-surface-raised: #fff;
+    --ui-color-text: #171724;
+    --ui-color-muted: #66667a;
+    --ui-color-border: #dcdce7;
+    --ui-color-danger: #c3273f;
+    --ui-color-focus: #775cf1;
+    --ui-radius-sm: 0.375rem;
+    --ui-radius-md: 0.75rem;
+    --ui-radius-lg: 1.25rem;
+    --ui-space-1: 0.25rem;
+    --ui-space-2: 0.5rem;
+    --ui-space-3: 0.75rem;
+    --ui-space-4: 1rem;
+    --ui-space-5: 1.5rem;
+    --ui-space-6: 2rem;
+    --ui-shadow-sm: 0 1px 2px rgb(20 20 35 / 8%);
+    --ui-shadow-md: 0 10px 30px rgb(20 20 35 / 12%);
+    --ui-shadow-lg: 0 24px 64px rgb(20 20 35 / 18%);
+    --ui-font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --ui-duration-fast: 120ms;
+    --ui-duration-normal: 220ms;
+    --ui-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  }
+}

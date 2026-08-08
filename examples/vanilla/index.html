@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="WebStyle UI vanilla JavaScript integration example." />
+    <title>WebStyle UI — Vanilla</title>
+  </head>
+  <body>
+    <main class="ui-container ui-example-shell">
+      <p class="ui-example-kicker">Plain HTML + TypeScript</p>
+      <h1 data-reveal>Vanilla integration</h1>
+      <p>Components remain semantic HTML and are enhanced through an explicit registration call.</p>
+
+      <article class="ui-card" data-variant="elevated">
+        <span class="ui-badge">No framework runtime</span>
+        <h2>Portable behavior</h2>
+        <p>The same controller powers custom elements and framework adapters.</p>
+        <button class="ui-button" id="vanilla-modal-trigger" type="button">
+          Open vanilla modal
+        </button>
+      </article>
+
+      <ui-modal aria-labelledby="vanilla-modal-title" trigger="vanilla-modal-trigger">
+        <button
+          aria-label="Close vanilla modal"
+          class="ui-modal__backdrop"
+          data-ui-modal-backdrop
+          type="button"
+        ></button>
+        <section data-ui-modal-content>
+          <h2 id="vanilla-modal-title">Vanilla modal</h2>
+          <p>This dialog uses the framework-neutral modal controller.</p>
+          <button class="ui-button" data-ui-modal-close type="button">Close vanilla modal</button>
+        </section>
+      </ui-modal>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

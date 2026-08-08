@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "Sidebar Basic Navigation",
+  "id": "sidebar-basic",
+  "category": "navigation",
+  "version": "1.0.0",
+  "description": "Editable sidebar-basic navigation template with semantic markup and documented styling hooks.",
+  "dependencies": ["@webstyle/css"],
+  "requiredPackages": {
+    "@webstyle/css": ">=0.0.0"
+  },
+  "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+  "tags": ["navigation", "sidebar", "basic"],
+  "frameworks": ["html", "react"],
+  "requiresMotion": false,
+  "preview": "preview.svg",
+  "documentation": "README.md"
+}

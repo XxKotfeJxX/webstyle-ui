@@ -1,0 +1,47 @@
+{
+  "name": "webstyle-ui",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Framework-agnostic, override-first UI utilities, components, templates, and adapters.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.15.1",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "bundle:size": "node scripts/check-bundle-size.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm bundle:size && pnpm docs:validate",
+    "clean": "turbo run clean",
+    "dev": "turbo run dev --parallel",
+    "docs:validate": "node scripts/validate-docs.mjs && node scripts/validate-templates.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . && stylelint \"**/*.css\" --allow-empty-input",
+    "registry:generate": "node scripts/generate-registry.mjs",
+    "templates:seed": "node scripts/seed-templates.mjs",
+    "templates:validate": "node scripts/validate-templates.mjs",
+    "test": "turbo run test",
+    "test:e2e": "pnpm build && playwright test",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@changesets/cli": "^2.29.7",
+    "@eslint/js": "^9.34.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.18.0",
+    "eslint": "^9.34.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^16.3.0",
+    "happy-dom": "^18.0.1",
+    "prettier": "^3.6.2",
+    "stylelint": "^16.23.1",
+    "stylelint-config-standard": "^39.0.0",
+    "turbo": "^2.5.6",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.41.0",
+    "vitest": "^3.2.4"
+  }
+}

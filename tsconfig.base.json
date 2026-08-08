@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "allowJs": false,
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationMap": true,
+    "esModuleInterop": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleDetection": "force",
+    "moduleResolution": "Bundler",
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@webstyle/core": ["packages/core/src/index.ts"],
+      "@webstyle/core/*": ["packages/core/src/*"],
+      "@webstyle/elements": ["packages/elements/src/index.ts"],
+      "@webstyle/motion": ["packages/motion/src/index.ts"],
+      "@webstyle/motion/*": ["packages/motion/src/*"],
+      "@webstyle/react": ["packages/react/src/index.ts"],
+      "@webstyle/registry": ["packages/registry/src/index.ts"],
+      "@webstyle/shared": ["packages/shared/src/index.ts"]
+    },
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "verbatimModuleSyntax": true
+  }
+}

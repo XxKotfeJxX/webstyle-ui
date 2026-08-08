@@ -1,0 +1,87 @@
+@layer playground {
+  :root {
+    --ui-container-size: 72rem;
+  }
+
+  body {
+    background: var(--ui-color-background);
+    color: var(--ui-color-text);
+    min-block-size: 100vh;
+  }
+
+  :where(.ui-playground-header) {
+    align-items: center;
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--ui-color-primary) 18%, transparent),
+      transparent
+    );
+    display: flex;
+    gap: var(--ui-space-5);
+    justify-content: space-between;
+    padding: clamp(2rem, 8vw, 6rem)
+      max(var(--ui-space-5), calc((100vw - var(--ui-container-size)) / 2));
+  }
+
+  :where(.ui-playground-header h1) {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    letter-spacing: -0.06em;
+    margin-block: 0.15em;
+  }
+
+  :where(.ui-playground-main) {
+    display: grid;
+    gap: var(--ui-space-7);
+    padding-block: var(--ui-space-7);
+  }
+
+  :where(.ui-playground-kicker) {
+    color: var(--ui-color-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  :where(.ui-playground-row) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--ui-space-3);
+  }
+
+  :where(.ui-playground-gradient) {
+    --ui-gradient-from: color-mix(
+      in srgb,
+      var(--ui-color-primary) 22%,
+      var(--ui-color-surface-raised)
+    );
+    --ui-gradient-to: var(--ui-color-surface-raised);
+  }
+
+  :where(ui-accordion) {
+    display: grid;
+    gap: var(--ui-space-2);
+  }
+
+  :where(ui-accordion > button) {
+    background: var(--ui-color-surface-raised);
+    border: 1px solid var(--ui-color-border);
+    border-radius: var(--ui-radius-md);
+    color: inherit;
+    font: inherit;
+    padding: var(--ui-space-3);
+    text-align: start;
+  }
+
+  :where(ui-accordion > div) {
+    padding: var(--ui-space-3);
+  }
+
+  @media (width < 42rem) {
+    :where(.ui-playground-header) {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+}

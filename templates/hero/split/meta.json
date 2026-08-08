@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "Split Hero",
+  "id": "hero-split",
+  "category": "hero",
+  "version": "1.0.0",
+  "description": "Editable split hero template with semantic markup and documented styling hooks.",
+  "dependencies": ["@webstyle/css"],
+  "requiredPackages": {
+    "@webstyle/css": ">=0.0.0"
+  },
+  "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+  "tags": ["hero", "split"],
+  "frameworks": ["html", "react"],
+  "requiresMotion": false,
+  "preview": "preview.svg",
+  "documentation": "README.md"
+}

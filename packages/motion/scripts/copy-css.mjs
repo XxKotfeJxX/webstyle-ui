@@ -1,0 +1,4 @@
+import { copyFile } from "node:fs/promises";
+
+await copyFile("src/styles.css", "dist/styles.css");
+console.log("Copied optional motion styles to dist.");

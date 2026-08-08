@@ -1,0 +1,7 @@
+@layer app.templates {
+  .ui-template-input-floating-label {
+    --ui-template-accent: var(--ui-color-primary);
+
+    border-radius: var(--ui-radius-lg);
+  }
+}

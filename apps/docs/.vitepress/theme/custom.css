@@ -1,0 +1,19 @@
+@layer app {
+  :root {
+    --vp-c-brand-1: var(--ui-color-primary);
+    --vp-c-brand-2: #7d67ed;
+  }
+
+  .ui-doc-preview {
+    background: var(--ui-color-background);
+    border: 1px solid var(--ui-color-border);
+    border-radius: var(--ui-radius-lg);
+    margin-block: var(--ui-space-5);
+    padding: clamp(1rem, 4vw, 3rem);
+  }
+
+  .ui-doc-preview img {
+    border-radius: var(--ui-radius-md);
+    inline-size: 100%;
+  }
+}

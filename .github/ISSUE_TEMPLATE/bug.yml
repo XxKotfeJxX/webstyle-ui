@@ -1,0 +1,57 @@
+name: Bug report
+description: Report reproducible incorrect behavior.
+title: "[Bug]: "
+labels: ["type: bug", "status: needs-review"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the problem and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: "1. Install...\n2. Render...\n3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and environment
+      placeholder: "Chrome 140, Windows 11, Node 20"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Library version
+      placeholder: "@webstyle/core 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: reproduction-url
+    attributes:
+      label: Reproduction URL or repository
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

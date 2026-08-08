@@ -1,0 +1,49 @@
+@layer library.motion {
+  :where([data-ui-reveal]) {
+    opacity: 0;
+    transform: translateY(var(--ui-reveal-distance, 1.25rem));
+    transition:
+      opacity var(--ui-reveal-duration, 500ms) var(--ui-ease-standard),
+      transform var(--ui-reveal-duration, 500ms) var(--ui-ease-standard);
+  }
+
+  :where([data-ui-reveal][data-ui-visible]) {
+    opacity: 1;
+    transform: none;
+  }
+
+  :where([data-ui-magnetic]) {
+    transform: translate(var(--ui-magnetic-x, 0), var(--ui-magnetic-y, 0));
+    transition: transform 120ms var(--ui-ease-standard);
+  }
+
+  :where([data-ui-parallax]) {
+    transform: translateY(var(--ui-parallax-y, 0));
+    will-change: transform;
+  }
+
+  :where([data-ui-animated-gradient]) {
+    animation: ui-gradient-shift var(--ui-gradient-duration, 8s) ease infinite;
+    background-size: 200% 200%;
+  }
+
+  @keyframes ui-gradient-shift {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :where([data-ui-reveal], [data-ui-magnetic], [data-ui-parallax], [data-ui-animated-gradient]) {
+      animation: none;
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}

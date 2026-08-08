@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "name": "WebStyle official registry",
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "name": "Animated Gradient Motion",
+      "id": "animated-gradient",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable animated-gradient motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "animated", "gradient"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Default Button",
+      "id": "button-default",
+      "category": "button",
+      "version": "1.0.0",
+      "description": "Editable default button template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["button", "default"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Ghost Button",
+      "id": "button-ghost",
+      "category": "button",
+      "version": "1.0.0",
+      "description": "Editable ghost button template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["button", "ghost"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Gradient Button",
+      "id": "button-gradient",
+      "category": "button",
+      "version": "1.0.0",
+      "description": "Editable gradient button template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["button", "gradient"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Outline Button",
+      "id": "button-outline",
+      "category": "button",
+      "version": "1.0.0",
+      "description": "Editable outline button template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["button", "outline"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Soft Button",
+      "id": "button-soft",
+      "category": "button",
+      "version": "1.0.0",
+      "description": "Editable soft button template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["button", "soft"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Basic Card",
+      "id": "card-basic",
+      "category": "card",
+      "version": "1.0.0",
+      "description": "Editable basic card template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["card", "basic"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Bordered Card",
+      "id": "card-bordered",
+      "category": "card",
+      "version": "1.0.0",
+      "description": "Editable bordered card template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["card", "bordered"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Elevated Card",
+      "id": "card-elevated",
+      "category": "card",
+      "version": "1.0.0",
+      "description": "Editable elevated card template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["card", "elevated"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Interactive Card",
+      "id": "card-interactive",
+      "category": "card",
+      "version": "1.0.0",
+      "description": "Editable interactive card template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["card", "interactive"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Media Card Card",
+      "id": "card-media-card",
+      "category": "card",
+      "version": "1.0.0",
+      "description": "Editable media-card card template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["card", "media", "card"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Fade Reveal Motion",
+      "id": "fade-reveal",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable fade-reveal motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "fade", "reveal"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Centered Hero",
+      "id": "hero-centered",
+      "category": "hero",
+      "version": "1.0.0",
+      "description": "Editable centered hero template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["hero", "centered"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Gradient Hero",
+      "id": "hero-gradient",
+      "category": "hero",
+      "version": "1.0.0",
+      "description": "Editable gradient hero template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["hero", "gradient"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Image Hero",
+      "id": "hero-image",
+      "category": "hero",
+      "version": "1.0.0",
+      "description": "Editable image hero template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["hero", "image"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Split Hero",
+      "id": "hero-split",
+      "category": "hero",
+      "version": "1.0.0",
+      "description": "Editable split hero template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["hero", "split"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Default Input",
+      "id": "input-default",
+      "category": "input",
+      "version": "1.0.0",
+      "description": "Editable default input template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["input", "default"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Filled Input",
+      "id": "input-filled",
+      "category": "input",
+      "version": "1.0.0",
+      "description": "Editable filled input template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["input", "filled"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Floating Label Input",
+      "id": "input-floating-label",
+      "category": "input",
+      "version": "1.0.0",
+      "description": "Editable floating-label input template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["input", "floating", "label"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Outlined Input",
+      "id": "input-outlined",
+      "category": "input",
+      "version": "1.0.0",
+      "description": "Editable outlined input template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["input", "outlined"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Magnetic Button Motion",
+      "id": "magnetic-button",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable magnetic-button motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "magnetic", "button"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Basic Modal",
+      "id": "modal-basic",
+      "category": "modal",
+      "version": "1.0.0",
+      "description": "Editable basic modal template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/elements"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["modal", "basic"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Confirm Modal",
+      "id": "modal-confirm",
+      "category": "modal",
+      "version": "1.0.0",
+      "description": "Editable confirm modal template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/elements"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["modal", "confirm"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Drawer Style Modal",
+      "id": "modal-drawer-style",
+      "category": "modal",
+      "version": "1.0.0",
+      "description": "Editable drawer-style modal template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/elements"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["modal", "drawer", "style"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Form Modal",
+      "id": "modal-form",
+      "category": "modal",
+      "version": "1.0.0",
+      "description": "Editable form modal template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/elements"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["modal", "form"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Navbar Basic Navigation",
+      "id": "navbar-basic",
+      "category": "navigation",
+      "version": "1.0.0",
+      "description": "Editable navbar-basic navigation template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["navigation", "navbar", "basic"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Navbar Centered Navigation",
+      "id": "navbar-centered",
+      "category": "navigation",
+      "version": "1.0.0",
+      "description": "Editable navbar-centered navigation template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["navigation", "navbar", "centered"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Navbar Responsive Navigation",
+      "id": "navbar-responsive",
+      "category": "navigation",
+      "version": "1.0.0",
+      "description": "Editable navbar-responsive navigation template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/elements"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["navigation", "navbar", "responsive"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Parallax Motion",
+      "id": "parallax",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable parallax motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "parallax"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Sidebar Basic Navigation",
+      "id": "sidebar-basic",
+      "category": "navigation",
+      "version": "1.0.0",
+      "description": "Editable sidebar-basic navigation template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/css"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+      "tags": ["navigation", "sidebar", "basic"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": false,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Slide Reveal Motion",
+      "id": "slide-reveal",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable slide-reveal motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "slide", "reveal"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Text Scramble Motion",
+      "id": "text-scramble",
+      "category": "motion",
+      "version": "1.0.0",
+      "description": "Editable text-scramble motion template with semantic markup and documented styling hooks.",
+      "dependencies": ["@webstyle/motion"],
+      "requiredPackages": {
+        "@webstyle/css": ">=0.0.0"
+      },
+      "files": ["template.html", "styles.css", "README.md", "preview.svg", "behavior.ts"],
+      "tags": ["motion", "text", "scramble"],
+      "frameworks": ["html", "react"],
+      "requiresMotion": true,
+      "preview": "preview.svg",
+      "documentation": "README.md"
+    }
+  ]
+}
