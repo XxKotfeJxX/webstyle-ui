@@ -1,0 +1,7 @@
+@layer app.templates {
+  .ui-template-magnetic-button {
+    --ui-template-accent: var(--ui-color-primary);
+
+    overflow: hidden;
+  }
+}

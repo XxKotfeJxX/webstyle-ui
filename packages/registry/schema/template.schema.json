@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://webstyle.example/schemas/template/v1.json",
+  "title": "WebStyle template metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "name",
+    "id",
+    "category",
+    "version",
+    "description",
+    "dependencies",
+    "requiredPackages",
+    "files",
+    "tags",
+    "frameworks",
+    "requiresMotion",
+    "preview",
+    "documentation"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "category": { "enum": ["button", "card", "input", "navigation", "modal", "hero", "motion"] },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "description": { "type": "string", "minLength": 10 },
+    "dependencies": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "requiredPackages": { "type": "object", "additionalProperties": { "type": "string" } },
+    "files": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true },
+    "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "frameworks": {
+      "type": "array",
+      "items": { "enum": ["html", "react"] },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "requiresMotion": { "type": "boolean" },
+    "preview": { "type": "string" },
+    "documentation": { "type": "string" }
+  }
+}

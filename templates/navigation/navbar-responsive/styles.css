@@ -1,0 +1,19 @@
+@layer app.templates {
+  .ui-template-navbar-responsive {
+    --ui-template-accent: var(--ui-color-primary);
+
+    align-items: center;
+    display: flex;
+    gap: var(--ui-space-4);
+    justify-content: space-between;
+    padding: var(--ui-space-4);
+  }
+
+  .ui-template-navbar-responsive ul {
+    display: flex;
+    gap: var(--ui-space-4);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+}

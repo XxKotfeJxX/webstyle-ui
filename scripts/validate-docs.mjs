@@ -9,6 +9,16 @@ const requiredFiles = [
   "CHANGELOG.md",
 ];
 
+const requiredTemplateCategories = [
+  "button",
+  "card",
+  "input",
+  "navigation",
+  "modal",
+  "hero",
+  "motion",
+];
+
 const failures = [];
 
 for (const path of requiredFiles) {
@@ -18,6 +28,14 @@ for (const path of requiredFiles) {
     if (contents.trim().length < 80) failures.push(`${path} is unexpectedly short`);
   } catch {
     failures.push(`${path} is missing`);
+  }
+}
+
+for (const category of requiredTemplateCategories) {
+  try {
+    await access(`templates/${category}`);
+  } catch {
+    failures.push(`templates/${category} is missing`);
   }
 }
 
