@@ -1,0 +1,28 @@
+name: Documentation issue
+description: Report missing, outdated, incorrect, or confusing documentation.
+title: "[Docs]: "
+labels: ["type: docs", "area: docs", "status: needs-review"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Problem type
+      options: [Missing, Outdated, Incorrect, Confusing]
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page or file
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs to change?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
