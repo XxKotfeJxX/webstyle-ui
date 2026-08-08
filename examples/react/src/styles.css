@@ -1,0 +1,32 @@
+@layer example {
+  body {
+    background: var(--ui-color-background);
+    color: var(--ui-color-text);
+    min-block-size: 100vh;
+  }
+
+  :where(.ui-example-shell) {
+    display: grid;
+    gap: var(--ui-space-6);
+    max-inline-size: 52rem;
+    padding-block: clamp(3rem, 12vh, 8rem);
+  }
+
+  :where(.ui-example-shell > .ui-stack > h1) {
+    font-size: clamp(2.5rem, 9vw, 5rem);
+    letter-spacing: -0.06em;
+    margin: 0;
+  }
+
+  :where(.ui-example-kicker) {
+    color: var(--ui-color-primary);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  :root[data-ui-demo-accent] {
+    --ui-color-primary: #b13b72;
+  }
+}

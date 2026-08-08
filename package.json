@@ -10,7 +10,8 @@
   },
   "scripts": {
     "build": "turbo run build",
-    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm docs:validate",
+    "bundle:size": "node scripts/check-bundle-size.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm bundle:size && pnpm docs:validate",
     "clean": "turbo run clean",
     "dev": "turbo run dev --parallel",
     "docs:validate": "node scripts/validate-docs.mjs && node scripts/validate-templates.mjs",
@@ -21,12 +22,14 @@
     "templates:seed": "node scripts/seed-templates.mjs",
     "templates:validate": "node scripts/validate-templates.mjs",
     "test": "turbo run test",
-    "test:e2e": "turbo run test:e2e",
+    "test:e2e": "pnpm build && playwright test",
     "typecheck": "turbo run typecheck"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
     "@changesets/cli": "^2.29.7",
     "@eslint/js": "^9.34.0",
+    "@playwright/test": "^1.60.0",
     "@types/node": "^22.18.0",
     "eslint": "^9.34.0",
     "eslint-config-prettier": "^10.1.8",

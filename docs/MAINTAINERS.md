@@ -13,6 +13,8 @@ Corepack activates the pinned pnpm version. Turborepo runs dependency builds bef
 Use `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm build`, `pnpm docs:validate`, and relevant
 Playwright checks. Unit tests cover controllers, registry parsing, and CLI utilities; DOM tests
 cover focus and keyboard behavior; integration examples and documentation are browser-tested.
+`pnpm bundle:size` enforces coarse compressed-delivery guardrails on production package runtime
+assets. Update a budget only in a reviewed PR that explains the user-facing cost.
 
 ## Publishing and releases
 

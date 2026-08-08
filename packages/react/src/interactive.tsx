@@ -2,7 +2,9 @@ import { AccordionController } from "@webstyle/core/accordion";
 import { createDisclosure } from "@webstyle/core/disclosure";
 import { TabsController } from "@webstyle/core/tabs";
 import {
+  useId,
   useMemo,
+  useRef,
   useState,
   type ButtonHTMLAttributes,
   type HTMLAttributes,
@@ -114,10 +116,23 @@ export interface TabsProps extends HTMLAttributes<HTMLDivElement> {
   defaultValue: string;
   items: readonly TabItem[];
   onValueChange?: (value: string) => void;
+  orientation?: "horizontal" | "vertical";
 }
 
-export function Tabs({ className, defaultValue, items, onValueChange, ...props }: TabsProps) {
-  const controller = useMemo(() => new TabsController({ defaultValue }), [defaultValue]);
+export function Tabs({
+  className,
+  defaultValue,
+  items,
+  onValueChange,
+  orientation = "horizontal",
+  ...props
+}: TabsProps) {
+  const controller = useMemo(
+    () => new TabsController({ defaultValue, orientation }),
+    [defaultValue, orientation],
+  );
+  const id = useId();
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const [value, setValue] = useState(defaultValue);
   const select = (next: string): void => {
     controller.select(next);
@@ -126,13 +141,27 @@ export function Tabs({ className, defaultValue, items, onValueChange, ...props }
   };
   return (
     <div className={mergeClasses("ui-tabs", className)} {...props}>
-      <div className="ui-tabs__list" role="tablist">
-        {items.map((item) => (
+      <div aria-orientation={orientation} className="ui-tabs__list" role="tablist">
+        {items.map((item, index) => (
           <button
+            aria-controls={`${id}-panel-${item.value}`}
             aria-selected={item.value === value}
             className="ui-tabs__tab"
+            id={`${id}-tab-${item.value}`}
             key={item.value}
             onClick={() => select(item.value)}
+            onKeyDown={(event) => {
+              const next = controller.nextIndex(index, items.length, event.key);
+              if (next === index) return;
+              event.preventDefault();
+              const nextItem = items[next];
+              if (!nextItem) return;
+              select(nextItem.value);
+              tabRefs.current[next]?.focus();
+            }}
+            ref={(node) => {
+              tabRefs.current[index] = node;
+            }}
             role="tab"
             tabIndex={item.value === value ? 0 : -1}
             type="button"
@@ -145,8 +174,10 @@ export function Tabs({ className, defaultValue, items, onValueChange, ...props }
         <div
           className="ui-tabs__panel"
           hidden={item.value !== value}
+          id={`${id}-panel-${item.value}`}
           key={item.value}
           role="tabpanel"
+          aria-labelledby={`${id}-tab-${item.value}`}
         >
           {item.content}
         </div>

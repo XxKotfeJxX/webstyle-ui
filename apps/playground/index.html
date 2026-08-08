@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Interactive WebStyle UI component playground." />
+    <title>WebStyle UI Playground</title>
+  </head>
+  <body>
+    <header class="ui-playground-header">
+      <div>
+        <p class="ui-playground-kicker">WebStyle UI</p>
+        <h1>Component playground</h1>
+        <p>Real package imports, editable tokens, and framework-neutral behavior.</p>
+      </div>
+      <button class="ui-button" data-theme-toggle type="button">Use dark theme</button>
+    </header>
+
+    <main class="ui-container ui-playground-main">
+      <section aria-labelledby="primitive-heading" class="ui-stack" data-demo-reveal>
+        <div>
+          <p class="ui-playground-kicker">Primitives</p>
+          <h2 id="primitive-heading">Buttons, cards, badges, and inputs</h2>
+        </div>
+        <div class="ui-playground-row">
+          <button class="ui-button" type="button">Default</button>
+          <button class="ui-button" data-variant="outline" type="button">Outline</button>
+          <button class="ui-button" data-variant="ghost" type="button">Ghost</button>
+          <button class="ui-button" data-variant="gradient" type="button">Gradient</button>
+        </div>
+        <article class="ui-card" data-variant="elevated">
+          <span class="ui-badge">Portable CSS</span>
+          <h3>Override-first styling</h3>
+          <p>Change a semantic token without rebuilding the component.</p>
+          <label for="playground-email">Email</label>
+          <input
+            class="ui-input"
+            id="playground-email"
+            placeholder="you@example.com"
+            type="email"
+          />
+        </article>
+      </section>
+
+      <section aria-labelledby="behavior-heading" class="ui-stack" data-demo-reveal>
+        <div>
+          <p class="ui-playground-kicker">Behavior</p>
+          <h2 id="behavior-heading">Light-DOM custom elements</h2>
+        </div>
+        <ui-accordion collapsible>
+          <button
+            aria-controls="playground-panel-one"
+            data-ui-accordion-trigger="one"
+            type="button"
+          >
+            Why Light DOM?
+          </button>
+          <div data-ui-accordion-panel id="playground-panel-one">
+            Application CSS can override every documented hook.
+          </div>
+          <button
+            aria-controls="playground-panel-two"
+            data-ui-accordion-trigger="two"
+            type="button"
+          >
+            Is JavaScript required?
+          </button>
+          <div data-ui-accordion-panel id="playground-panel-two">
+            Primitives work without it; interactive components progressively enhance semantic
+            markup.
+          </div>
+        </ui-accordion>
+
+        <ui-tabs value="html">
+          <div class="ui-tabs__list" role="tablist" aria-label="Integration options">
+            <button class="ui-tabs__tab" data-ui-tab="html" role="tab" type="button">HTML</button>
+            <button class="ui-tabs__tab" data-ui-tab="react" role="tab" type="button">React</button>
+          </div>
+          <section class="ui-tabs__panel" data-ui-tab-panel="html" role="tabpanel">
+            Use semantic HTML and explicit element registration.
+          </section>
+          <section class="ui-tabs__panel" data-ui-tab-panel="react" role="tabpanel">
+            Use idiomatic React components backed by the same controllers.
+          </section>
+        </ui-tabs>
+
+        <button class="ui-button" id="playground-modal-trigger" type="button">
+          Open playground modal
+        </button>
+        <ui-modal aria-labelledby="playground-modal-title" trigger="playground-modal-trigger">
+          <button
+            aria-label="Close playground modal"
+            class="ui-modal__backdrop"
+            data-ui-modal-backdrop
+            type="button"
+          ></button>
+          <section data-ui-modal-content>
+            <h2 id="playground-modal-title">Playground modal</h2>
+            <p>Focus is trapped here and restored to the trigger after dismissal.</p>
+            <button class="ui-button" data-ui-modal-close type="button">
+              Close playground modal
+            </button>
+          </section>
+        </ui-modal>
+      </section>
+
+      <section
+        aria-labelledby="motion-heading"
+        class="ui-card ui-playground-gradient"
+        data-demo-reveal
+      >
+        <p class="ui-playground-kicker">Optional motion</p>
+        <h2 id="motion-heading" data-scramble>Motion respects user preferences</h2>
+        <p>Effects are imported independently and collapse to readable static states.</p>
+        <button class="ui-button" data-scramble-trigger type="button">Replay text scramble</button>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -10,6 +10,7 @@ export default tseslint.config(
       "**/coverage/**",
       "**/.vitepress/cache/**",
       "**/.vitepress/dist/**",
+      "**/.vitepress/.temp/**",
       ".tools/**",
       "playwright-report/**",
       "test-results/**",
