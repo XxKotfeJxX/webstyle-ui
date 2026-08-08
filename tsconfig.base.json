@@ -18,6 +18,12 @@
     "noImplicitReturns": true,
     "noUncheckedIndexedAccess": true,
     "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@webstyle/core": ["packages/core/src/index.ts"],
+      "@webstyle/core/*": ["packages/core/src/*"],
+      "@webstyle/shared": ["packages/shared/src/index.ts"]
+    },
     "skipLibCheck": true,
     "strict": true,
     "target": "ES2022",

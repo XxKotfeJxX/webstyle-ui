@@ -1,0 +1,25 @@
+@layer library.components {
+  :where(.ui-tabs__list) {
+    border-block-end: 1px solid var(--ui-color-border);
+    display: flex;
+    gap: var(--ui-space-2);
+  }
+
+  :where(.ui-tabs__tab) {
+    background: transparent;
+    border: 0;
+    border-block-end: 2px solid transparent;
+    color: var(--ui-color-muted);
+    cursor: pointer;
+    padding: var(--ui-space-3) var(--ui-space-2);
+  }
+
+  :where(.ui-tabs__tab[aria-selected="true"]) {
+    border-block-end-color: var(--ui-color-primary);
+    color: var(--ui-color-text);
+  }
+
+  :where(.ui-tabs__panel) {
+    padding-block: var(--ui-space-4);
+  }
+}

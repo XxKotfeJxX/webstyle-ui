@@ -1,0 +1,24 @@
+@layer library.components {
+  :where(.ui-accordion) {
+    border-block-start: 1px solid var(--ui-color-border);
+  }
+
+  :where(.ui-accordion__trigger) {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    border-block-end: 1px solid var(--ui-color-border);
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    inline-size: 100%;
+    justify-content: space-between;
+    padding: var(--ui-space-4) 0;
+    text-align: start;
+  }
+
+  :where(.ui-accordion__panel) {
+    border-block-end: 1px solid var(--ui-color-border);
+    padding: var(--ui-space-4) 0;
+  }
+}

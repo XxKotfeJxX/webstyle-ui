@@ -1,0 +1,12 @@
+@layer library.components {
+  :where(.ui-tooltip) {
+    background: var(--ui-color-text);
+    border-radius: var(--ui-radius-sm);
+    color: var(--ui-color-background);
+    font-size: 0.8125rem;
+    max-inline-size: 18rem;
+    padding: var(--ui-space-2) var(--ui-space-3);
+    position: absolute;
+    z-index: 30;
+  }
+}

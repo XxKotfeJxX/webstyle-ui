@@ -1,0 +1,37 @@
+{
+  "name": "@webstyle/css",
+  "version": "0.0.0",
+  "description": "Override-first tokens, utilities, themes, and component styles for WebStyle UI.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/index.css",
+    "./tokens.css": "./dist/tokens.css",
+    "./themes.css": "./dist/themes.css",
+    "./utilities.css": "./dist/utilities.css",
+    "./button.css": "./dist/components/button.css",
+    "./card.css": "./dist/components/card.css",
+    "./input.css": "./dist/components/input.css",
+    "./modal.css": "./dist/components/modal.css",
+    "./accordion.css": "./dist/components/accordion.css",
+    "./dropdown.css": "./dist/components/dropdown.css",
+    "./tabs.css": "./dist/components/tabs.css",
+    "./tooltip.css": "./dist/components/tooltip.css"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "test": "vitest run",
+    "typecheck": "node -e \"console.log('CSS package has no TypeScript sources')\""
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

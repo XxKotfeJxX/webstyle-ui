@@ -1,0 +1,19 @@
+@layer library.tokens {
+  :where([data-ui-theme="dark"], .ui-theme-dark) {
+    color-scheme: dark;
+
+    --ui-color-primary: #9d8cff;
+    --ui-color-primary-contrast: #171126;
+    --ui-color-background: #11111a;
+    --ui-color-surface: #1a1a27;
+    --ui-color-surface-raised: #242435;
+    --ui-color-text: #f5f3ff;
+    --ui-color-muted: #b2aec3;
+    --ui-color-border: #39384b;
+    --ui-color-danger: #ff7185;
+    --ui-color-focus: #b1a4ff;
+    --ui-shadow-sm: 0 1px 2px rgb(0 0 0 / 25%);
+    --ui-shadow-md: 0 10px 30px rgb(0 0 0 / 35%);
+    --ui-shadow-lg: 0 24px 64px rgb(0 0 0 / 45%);
+  }
+}
