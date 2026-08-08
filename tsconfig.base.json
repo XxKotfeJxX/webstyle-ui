@@ -26,6 +26,7 @@
       "@webstyle/motion": ["packages/motion/src/index.ts"],
       "@webstyle/motion/*": ["packages/motion/src/*"],
       "@webstyle/react": ["packages/react/src/index.ts"],
+      "@webstyle/registry": ["packages/registry/src/index.ts"],
       "@webstyle/shared": ["packages/shared/src/index.ts"]
     },
     "skipLibCheck": true,

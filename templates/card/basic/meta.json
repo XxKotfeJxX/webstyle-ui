@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "Basic Card",
+  "id": "card-basic",
+  "category": "card",
+  "version": "1.0.0",
+  "description": "Editable basic card template with semantic markup and documented styling hooks.",
+  "dependencies": ["@webstyle/css"],
+  "requiredPackages": {
+    "@webstyle/css": ">=0.0.0"
+  },
+  "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+  "tags": ["card", "basic"],
+  "frameworks": ["html", "react"],
+  "requiresMotion": false,
+  "preview": "preview.svg",
+  "documentation": "README.md"
+}

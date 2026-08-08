@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "Floating Label Input",
+  "id": "input-floating-label",
+  "category": "input",
+  "version": "1.0.0",
+  "description": "Editable floating-label input template with semantic markup and documented styling hooks.",
+  "dependencies": ["@webstyle/css"],
+  "requiredPackages": {
+    "@webstyle/css": ">=0.0.0"
+  },
+  "files": ["template.html", "styles.css", "README.md", "preview.svg"],
+  "tags": ["input", "floating", "label"],
+  "frameworks": ["html", "react"],
+  "requiresMotion": false,
+  "preview": "preview.svg",
+  "documentation": "README.md"
+}

@@ -1,0 +1,7 @@
+@layer app.templates {
+  .ui-template-modal-basic {
+    --ui-template-accent: var(--ui-color-primary);
+
+    border-radius: var(--ui-radius-lg);
+  }
+}
