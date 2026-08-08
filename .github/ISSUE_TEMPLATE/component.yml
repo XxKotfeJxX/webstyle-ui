@@ -1,0 +1,48 @@
+name: Component or template proposal
+description: Propose a portable component or editable template.
+title: "[Proposal]: "
+labels: ["type: feature", "status: needs-review"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Primitive, Interactive component, Experience component, Template]
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose and use cases
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: html-api
+    attributes:
+      label: Expected HTML API
+      render: html
+  - type: textarea
+    id: react-api
+    attributes:
+      label: Expected React API
+      render: tsx
+  - type: textarea
+    id: styling
+    attributes:
+      label: Styling requirements
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility requirements
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Reference images or links
