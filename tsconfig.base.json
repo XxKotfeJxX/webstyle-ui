@@ -22,6 +22,8 @@
     "paths": {
       "@webstyle/core": ["packages/core/src/index.ts"],
       "@webstyle/core/*": ["packages/core/src/*"],
+      "@webstyle/elements": ["packages/elements/src/index.ts"],
+      "@webstyle/react": ["packages/react/src/index.ts"],
       "@webstyle/shared": ["packages/shared/src/index.ts"]
     },
     "skipLibCheck": true,

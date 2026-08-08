@@ -1,0 +1,39 @@
+{
+  "name": "@webstyle/elements",
+  "version": "0.0.0",
+  "description": "Light-DOM Custom Elements and progressive enhancement for WebStyle UI.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": [
+    "./dist/auto.js"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./auto": {
+      "types": "./dist/auto.d.ts",
+      "import": "./dist/auto.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "test": "vitest run --environment happy-dom",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@webstyle/core": "workspace:*"
+  },
+  "devDependencies": {
+    "happy-dom": "^18.0.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
