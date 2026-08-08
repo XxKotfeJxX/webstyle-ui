@@ -1,0 +1,53 @@
+{
+  "name": "@webstyle/motion",
+  "version": "0.0.0",
+  "description": "Optional, reduced-motion-aware visual effects for WebStyle UI.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./animated-gradient": {
+      "types": "./dist/animated-gradient.d.ts",
+      "import": "./dist/animated-gradient.js"
+    },
+    "./fade-reveal": {
+      "types": "./dist/fade-reveal.d.ts",
+      "import": "./dist/fade-reveal.js"
+    },
+    "./magnetic-button": {
+      "types": "./dist/magnetic-button.d.ts",
+      "import": "./dist/magnetic-button.js"
+    },
+    "./parallax": {
+      "types": "./dist/parallax.d.ts",
+      "import": "./dist/parallax.js"
+    },
+    "./text-scramble": {
+      "types": "./dist/text-scramble.d.ts",
+      "import": "./dist/text-scramble.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "scripts": {
+    "build": "tsup && node scripts/copy-css.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "test": "vitest run --environment happy-dom",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "happy-dom": "^18.0.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
