@@ -31,7 +31,7 @@
     "@webstyle/core": "workspace:*"
   },
   "devDependencies": {
-    "happy-dom": "^18.0.1",
+    "happy-dom": "^20.11.1",
     "tsup": "^8.5.0",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
