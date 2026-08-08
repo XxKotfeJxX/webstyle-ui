@@ -16,7 +16,7 @@
     "@webstyle/motion": "workspace:*"
   },
   "devDependencies": {
-    "happy-dom": "^18.0.1",
+    "happy-dom": "^20.11.1",
     "typescript": "^5.9.2",
     "vite": "^7.1.3",
     "vitest": "^3.2.4"
