@@ -3,7 +3,7 @@
 Viewport-driven optional reveal.
 
 <div class="ui-doc-preview">
-<div class="ui-fade-reveal">Fade Reveal preview</div>
+<div class="ui-doc-demo-surface" data-ui-reveal data-ui-visible>Visible state with a reduced-motion fallback.</div>
 </div>
 
 ## Installation and imports
@@ -17,7 +17,9 @@ import { createFadeReveal } from "@webstyle/motion";
 ## Plain HTML
 
 ```html
-<div class="ui-fade-reveal">Fade Reveal preview</div>
+<div class="ui-doc-demo-surface" data-ui-reveal data-ui-visible>
+  Visible state with a reduced-motion fallback.
+</div>
 ```
 
 ## React

@@ -65,9 +65,15 @@ importers:
       '@webstyle/css':
         specifier: workspace:*
         version: link:../../packages/css
+      '@webstyle/elements':
+        specifier: workspace:*
+        version: link:../../packages/elements
       '@webstyle/motion':
         specifier: workspace:*
         version: link:../../packages/motion
+      vue:
+        specifier: ^3.5.41
+        version: 3.5.41(typescript@5.9.3)
     devDependencies:
       prettier:
         specifier: ^3.6.2

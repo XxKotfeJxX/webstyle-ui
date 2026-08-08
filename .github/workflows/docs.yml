@@ -33,6 +33,8 @@ jobs:
         run: pnpm turbo run build --filter=@webstyle/docs
         env:
           DOCS_BASE: /webstyle-ui/
+      - name: Validate GitHub Pages asset paths
+        run: pnpm docs:validate:pages
       - uses: actions/upload-pages-artifact@v4
         with:
           path: apps/docs/.vitepress/dist

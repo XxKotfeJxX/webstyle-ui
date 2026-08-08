@@ -3,7 +3,7 @@
 Keyboard-navigable content views.
 
 <div class="ui-doc-preview">
-<div class="ui-tabs">Tabs preview</div>
+<ui-tabs><div class="ui-tabs__list" role="tablist"><button class="ui-tabs__tab" data-ui-tab="overview" role="tab">Overview</button><button class="ui-tabs__tab" data-ui-tab="api" role="tab">API</button></div><div class="ui-tabs__panel" data-ui-tab-panel="overview" role="tabpanel">Framework-independent behavior.</div><div class="ui-tabs__panel" data-ui-tab-panel="api" role="tabpanel">Typed controller contracts.</div></ui-tabs>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,18 @@ import { Tabs } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-tabs">Tabs preview</div>
+<ui-tabs
+  ><div class="ui-tabs__list" role="tablist">
+    <button class="ui-tabs__tab" data-ui-tab="overview" role="tab">Overview</button
+    ><button class="ui-tabs__tab" data-ui-tab="api" role="tab">API</button>
+  </div>
+  <div class="ui-tabs__panel" data-ui-tab-panel="overview" role="tabpanel">
+    Framework-independent behavior.
+  </div>
+  <div class="ui-tabs__panel" data-ui-tab-panel="api" role="tabpanel">
+    Typed controller contracts.
+  </div></ui-tabs
+>
 ```
 
 ## React

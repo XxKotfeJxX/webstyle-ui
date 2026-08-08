@@ -3,7 +3,7 @@
 Expandable content groups.
 
 <div class="ui-doc-preview">
-<div class="ui-accordion">Accordion preview</div>
+<ui-accordion collapsible><button class="ui-accordion__trigger" data-ui-accordion-trigger="details" aria-controls="docs-accordion-panel" aria-expanded="true">What is portable behavior?<span aria-hidden="true">+</span></button><div class="ui-accordion__panel" id="docs-accordion-panel">The same controller powers HTML, Custom Elements, and adapters.</div></ui-accordion>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,19 @@ import { Accordion } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-accordion">Accordion preview</div>
+<ui-accordion collapsible
+  ><button
+    class="ui-accordion__trigger"
+    data-ui-accordion-trigger="details"
+    aria-controls="docs-accordion-panel"
+    aria-expanded="true"
+  >
+    What is portable behavior?<span aria-hidden="true">+</span>
+  </button>
+  <div class="ui-accordion__panel" id="docs-accordion-panel">
+    The same controller powers HTML, Custom Elements, and adapters.
+  </div></ui-accordion
+>
 ```
 
 ## React

@@ -3,7 +3,7 @@
 CSS-only background movement.
 
 <div class="ui-doc-preview">
-<div class="ui-animated-gradient">Animated Gradient preview</div>
+<div class="ui-doc-demo-gradient" data-ui-animated-gradient>Animated gradient</div>
 </div>
 
 ## Installation and imports
@@ -17,7 +17,7 @@ import { createAnimatedGradient } from "@webstyle/motion";
 ## Plain HTML
 
 ```html
-<div class="ui-animated-gradient">Animated Gradient preview</div>
+<div class="ui-doc-demo-gradient" data-ui-animated-gradient>Animated gradient</div>
 ```
 
 ## React

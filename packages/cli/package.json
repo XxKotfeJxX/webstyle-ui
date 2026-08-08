@@ -1,6 +1,6 @@
 {
   "name": "@webstyle/cli",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Safe local template installer and diagnostics for WebStyle UI.",
   "type": "module",
   "license": "MIT",

@@ -3,7 +3,7 @@
 Surface for grouped content.
 
 <div class="ui-doc-preview">
-<article class="ui-card"><h2>Card title</h2><p>Portable content.</p></article>
+<article class="ui-card" data-variant="elevated"><span class="ui-badge">Portable</span><h2>Card title</h2><p>Compose this surface with semantic content.</p></article>
 </div>
 
 ## Installation and imports
@@ -16,9 +16,10 @@ import { Card } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<article class="ui-card">
+<article class="ui-card" data-variant="elevated">
+  <span class="ui-badge">Portable</span>
   <h2>Card title</h2>
-  <p>Portable content.</p>
+  <p>Compose this surface with semantic content.</p>
 </article>
 ```
 

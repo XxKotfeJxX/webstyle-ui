@@ -3,7 +3,7 @@
 Compact status or category label.
 
 <div class="ui-doc-preview">
-<div class="ui-badge">Badge preview</div>
+<span class="ui-badge">Ready to ship</span>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,7 @@ import { Badge } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-badge">Badge preview</div>
+<span class="ui-badge">Ready to ship</span>
 ```
 
 ## React

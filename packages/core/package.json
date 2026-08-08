@@ -1,6 +1,6 @@
 {
   "name": "@webstyle/core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Framework-independent accessible component behavior for WebStyle UI.",
   "type": "module",
   "license": "MIT",

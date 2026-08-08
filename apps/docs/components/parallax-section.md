@@ -3,7 +3,7 @@
 Frame-throttled scroll depth.
 
 <div class="ui-doc-preview">
-<div class="ui-parallax-section">Parallax Section preview</div>
+<div class="ui-doc-demo-surface" data-ui-parallax>Transform-only parallax layer</div>
 </div>
 
 ## Installation and imports
@@ -17,7 +17,7 @@ import { createParallaxSection } from "@webstyle/motion";
 ## Plain HTML
 
 ```html
-<div class="ui-parallax-section">Parallax Section preview</div>
+<div class="ui-doc-demo-surface" data-ui-parallax>Transform-only parallax layer</div>
 ```
 
 ## React

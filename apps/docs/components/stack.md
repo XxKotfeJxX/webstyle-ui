@@ -3,7 +3,7 @@
 Vertical layout primitive.
 
 <div class="ui-doc-preview">
-<div class="ui-stack">Stack preview</div>
+<div class="ui-stack"><span class="ui-badge">First item</span><span class="ui-badge">Second item</span><span class="ui-badge">Third item</span></div>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,10 @@ import { Stack } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-stack">Stack preview</div>
+<div class="ui-stack">
+  <span class="ui-badge">First item</span><span class="ui-badge">Second item</span
+  ><span class="ui-badge">Third item</span>
+</div>
 ```
 
 ## React

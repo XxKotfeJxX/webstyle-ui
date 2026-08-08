@@ -18,6 +18,13 @@ export default defineConfig({
   title: "WebStyle UI",
   description: "Framework-agnostic components and editable templates.",
   base: process.env.DOCS_BASE ?? "/",
+  vue: {
+    template: {
+      compilerOptions: {
+        isCustomElement: (tag) => tag.startsWith("ui-"),
+      },
+    },
+  },
   cleanUrls: true,
   lastUpdated: true,
   themeConfig: {

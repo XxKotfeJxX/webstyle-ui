@@ -1,6 +1,6 @@
 {
   "name": "@webstyle/elements",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Light-DOM Custom Elements and progressive enhancement for WebStyle UI.",
   "type": "module",
   "license": "MIT",
