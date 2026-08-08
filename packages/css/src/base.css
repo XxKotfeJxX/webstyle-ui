@@ -1,0 +1,16 @@
+@layer library.base {
+  :where(html) {
+    background: var(--ui-color-background);
+    color: var(--ui-color-text);
+    font-family: var(--ui-font-sans);
+  }
+
+  :where(:focus-visible) {
+    outline: 3px solid color-mix(in srgb, var(--ui-color-focus), transparent 35%);
+    outline-offset: 2px;
+  }
+
+  :where([hidden]) {
+    display: none;
+  }
+}

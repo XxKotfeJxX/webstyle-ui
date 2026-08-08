@@ -1,0 +1,28 @@
+@layer library.components {
+  :where(.ui-modal, ui-modal) {
+    inset: 0;
+    position: fixed;
+    z-index: 1000;
+  }
+
+  :where(.ui-modal__backdrop) {
+    background: rgb(8 8 18 / 65%);
+    inset: 0;
+    position: absolute;
+  }
+
+  :where(.ui-modal__content) {
+    background: var(--ui-color-surface-raised);
+    border: 1px solid var(--ui-color-border);
+    border-radius: var(--ui-modal-radius, var(--ui-radius-lg));
+    box-shadow: var(--ui-shadow-lg);
+    inline-size: min(calc(100% - 2rem), var(--ui-modal-size, 36rem));
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    max-block-size: calc(100dvh - 2rem);
+    overflow: auto;
+    padding: var(--ui-space-5);
+    position: absolute;
+    transform: translate(-50%, -50%);
+  }
+}
