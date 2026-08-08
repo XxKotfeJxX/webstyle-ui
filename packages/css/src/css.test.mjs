@@ -12,6 +12,12 @@ describe("CSS architecture", () => {
     const tokens = await readFile(new URL("./tokens.css", import.meta.url), "utf8");
     const themes = await readFile(new URL("./themes.css", import.meta.url), "utf8");
     expect(tokens).toContain("--ui-color-primary");
-    expect(themes).toContain('[data-ui-theme="dark"]');
+    expect(themes).toContain(':is([data-ui-theme="dark"], .ui-theme-dark)');
+  });
+
+  it("keeps closed custom-element modals out of the interaction layer", async () => {
+    const modal = await readFile(new URL("./components/modal.css", import.meta.url), "utf8");
+    expect(modal).toContain("ui-modal:not([open])");
+    expect(modal).toContain("display: none");
   });
 });

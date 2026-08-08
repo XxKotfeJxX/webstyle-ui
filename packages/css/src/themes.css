@@ -1,5 +1,5 @@
 @layer library.tokens {
-  :where([data-ui-theme="dark"], .ui-theme-dark) {
+  :is([data-ui-theme="dark"], .ui-theme-dark) {
     color-scheme: dark;
 
     --ui-color-primary: #9d8cff;

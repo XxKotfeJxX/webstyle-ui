@@ -53,6 +53,15 @@ and [ARCHITECTURE.md](ARCHITECTURE.md).
 The documentation application lives in `apps/docs` and is deployed to
 [GitHub Pages](https://xxkotfejxx.github.io/webstyle-ui/).
 
+Run the integration surfaces independently:
+
+```bash
+pnpm --filter @webstyle/playground dev
+pnpm --filter @webstyle/example-vanilla dev
+pnpm --filter @webstyle/example-react dev
+pnpm test:e2e
+```
+
 ## License
 
 [MIT](LICENSE)

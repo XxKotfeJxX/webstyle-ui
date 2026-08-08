@@ -16,16 +16,19 @@ describe("custom elements", () => {
   it("connects modal state and restores the trigger", async () => {
     document.body.innerHTML = `
       <button id="open-modal">Open</button>
-      <ui-modal trigger="open-modal">
+      <ui-modal aria-labelledby="modal-title" trigger="open-modal">
         <div data-ui-modal-backdrop></div>
-        <section data-ui-modal-content><button data-ui-modal-close>Close</button></section>
+        <section data-ui-modal-content><h2 id="modal-title">Title</h2><button data-ui-modal-close>Close</button></section>
       </ui-modal>`;
     await new Promise<void>((resolve) => queueMicrotask(resolve));
     const trigger = document.querySelector<HTMLButtonElement>("#open-modal");
     const modal = document.querySelector<HTMLElement>("ui-modal");
     const close = document.querySelector<HTMLButtonElement>("[data-ui-modal-close]");
+    const content = document.querySelector<HTMLElement>("[data-ui-modal-content]");
     trigger?.focus();
-    modal?.setAttribute("open", "");
+    trigger?.click();
+    expect(modal?.hasAttribute("open")).toBe(true);
+    expect(content?.getAttribute("aria-labelledby")).toBe("modal-title");
     expect(document.activeElement).toBe(close);
     close?.click();
     expect(modal?.hasAttribute("open")).toBe(false);
