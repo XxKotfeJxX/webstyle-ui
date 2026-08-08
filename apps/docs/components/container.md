@@ -3,7 +3,7 @@
 Centered content-width primitive.
 
 <div class="ui-doc-preview">
-<div class="ui-container">Container preview</div>
+<div class="ui-container"><article class="ui-card"><strong>Centered container</strong><p>Content stays readable at every viewport width.</p></article></div>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,12 @@ import { Container } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-container">Container preview</div>
+<div class="ui-container">
+  <article class="ui-card">
+    <strong>Centered container</strong>
+    <p>Content stays readable at every viewport width.</p>
+  </article>
+</div>
 ```
 
 ## React

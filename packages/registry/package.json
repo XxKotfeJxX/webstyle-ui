@@ -1,6 +1,6 @@
 {
   "name": "@webstyle/registry",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Versioned registry schema and loaders for WebStyle UI templates.",
   "type": "module",
   "license": "MIT",

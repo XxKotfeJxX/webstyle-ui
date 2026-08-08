@@ -3,7 +3,7 @@
 Supplementary pointer and focus description.
 
 <div class="ui-doc-preview">
-<div class="ui-tooltip">Tooltip preview</div>
+<ui-tooltip><button class="ui-button" data-ui-tooltip-trigger aria-describedby="docs-tooltip">Focus or hover</button><span id="docs-tooltip" data-ui-tooltip-content>Helpful context</span></ui-tooltip>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,11 @@ import { Tooltip } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-tooltip">Tooltip preview</div>
+<ui-tooltip
+  ><button class="ui-button" data-ui-tooltip-trigger aria-describedby="docs-tooltip">
+    Focus or hover</button
+  ><span id="docs-tooltip" data-ui-tooltip-content>Helpful context</span></ui-tooltip
+>
 ```
 
 ## React

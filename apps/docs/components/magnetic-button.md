@@ -3,7 +3,7 @@
 Pointer-relative transform.
 
 <div class="ui-doc-preview">
-<div class="ui-magnetic-button">Magnetic Button preview</div>
+<button class="ui-button" data-ui-magnetic>Move your pointer around me</button>
 </div>
 
 ## Installation and imports
@@ -17,7 +17,7 @@ import { createMagneticButton } from "@webstyle/motion";
 ## Plain HTML
 
 ```html
-<div class="ui-magnetic-button">Magnetic Button preview</div>
+<button class="ui-button" data-ui-magnetic>Move your pointer around me</button>
 ```
 
 ## React

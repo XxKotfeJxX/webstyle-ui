@@ -9,6 +9,7 @@ describe("documentation content", () => {
       const contents = await readFile(`components/${page}`, "utf8");
       expect(contents).toContain("## Accessibility and keyboard behavior");
       expect(contents).toContain("## CSS custom properties and hooks");
+      expect(contents).not.toMatch(/>[^<]+ preview<\/div>/);
     }
   });
 

@@ -3,7 +3,7 @@
 Anchored action menu.
 
 <div class="ui-doc-preview">
-<div class="ui-dropdown">Dropdown preview</div>
+<ui-dropdown><button class="ui-button" data-ui-dropdown-trigger aria-haspopup="menu">Actions</button><div class="ui-dropdown__menu" data-ui-dropdown-menu role="menu"><button class="ui-dropdown__item" role="menuitem">Duplicate</button><button class="ui-dropdown__item" role="menuitem">Archive</button></div></ui-dropdown>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,13 @@ import { Dropdown } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-dropdown">Dropdown preview</div>
+<ui-dropdown
+  ><button class="ui-button" data-ui-dropdown-trigger aria-haspopup="menu">Actions</button>
+  <div class="ui-dropdown__menu" data-ui-dropdown-menu role="menu">
+    <button class="ui-dropdown__item" role="menuitem">Duplicate</button
+    ><button class="ui-dropdown__item" role="menuitem">Archive</button>
+  </div></ui-dropdown
+>
 ```
 
 ## React

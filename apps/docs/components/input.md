@@ -3,7 +3,7 @@
 Native form control styling.
 
 <div class="ui-doc-preview">
-<div class="ui-input">Input preview</div>
+<label class="ui-field"><span class="ui-label">Email address</span><input class="ui-input" type="email" placeholder="you@example.com"><span class="ui-field-message">We will only use this for account notices.</span></label>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,13 @@ import { Input } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-input">Input preview</div>
+<label class="ui-field"
+  ><span class="ui-label">Email address</span
+  ><input class="ui-input" type="email" placeholder="you@example.com" /><span
+    class="ui-field-message"
+    >We will only use this for account notices.</span
+  ></label
+>
 ```
 
 ## React
