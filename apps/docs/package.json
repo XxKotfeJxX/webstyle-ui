@@ -1,0 +1,24 @@
+{
+  "name": "@webstyle/docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-content.mjs && vitepress build .",
+    "clean": "node -e \"require('node:fs').rmSync('.vitepress/dist',{recursive:true,force:true})\"",
+    "dev": "node scripts/generate-content.mjs && vitepress dev .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@webstyle/css": "workspace:*",
+    "@webstyle/motion": "workspace:*"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "search-insights": "^2.17.3",
+    "typescript": "^5.9.2",
+    "vitepress": "^1.6.4",
+    "vitest": "^3.2.4"
+  }
+}

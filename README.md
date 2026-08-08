@@ -50,8 +50,8 @@ The project uses pnpm workspaces, strict TypeScript, Turborepo, ESLint, Stylelin
 and Playwright. Run `pnpm check` before requesting review. See [CONTRIBUTING.md](CONTRIBUTING.md)
 and [ARCHITECTURE.md](ARCHITECTURE.md).
 
-The documentation application lives in `apps/docs`; its deployment URL will be added before the
-first public release.
+The documentation application lives in `apps/docs` and is deployed to
+[GitHub Pages](https://xxkotfejxx.github.io/webstyle-ui/).
 
 ## License
 
