@@ -112,15 +112,41 @@ const motionIds = new Set([
   "animated-gradient",
 ]);
 
+const previews = {
+  button: '<button class="ui-button" data-variant="outline">Continue</button>',
+  card: '<article class="ui-card" data-variant="elevated"><span class="ui-badge">Portable</span><h2>Card title</h2><p>Compose this surface with semantic content.</p></article>',
+  badge: '<span class="ui-badge">Ready to ship</span>',
+  input:
+    '<label class="ui-field"><span class="ui-label">Email address</span><input class="ui-input" type="email" placeholder="you@example.com"><span class="ui-field-message">We will only use this for account notices.</span></label>',
+  stack:
+    '<div class="ui-stack"><span class="ui-badge">First item</span><span class="ui-badge">Second item</span><span class="ui-badge">Third item</span></div>',
+  container:
+    '<div class="ui-container"><article class="ui-card"><strong>Centered container</strong><p>Content stays readable at every viewport width.</p></article></div>',
+  modal:
+    '<button class="ui-button" id="docs-modal-trigger">Open modal</button><ui-modal trigger="docs-modal-trigger" aria-labelledby="docs-modal-title"><div class="ui-modal__backdrop" data-ui-modal-backdrop></div><section data-ui-modal-content><h2 id="docs-modal-title">Review changes</h2><p>The dialog traps focus and restores it when closed.</p><button class="ui-button" data-ui-modal-close>Close</button></section></ui-modal>',
+  accordion:
+    '<ui-accordion collapsible><button class="ui-accordion__trigger" data-ui-accordion-trigger="details" aria-controls="docs-accordion-panel" aria-expanded="true">What is portable behavior?<span aria-hidden="true">+</span></button><div class="ui-accordion__panel" id="docs-accordion-panel">The same controller powers HTML, Custom Elements, and adapters.</div></ui-accordion>',
+  dropdown:
+    '<ui-dropdown><button class="ui-button" data-ui-dropdown-trigger aria-haspopup="menu">Actions</button><div class="ui-dropdown__menu" data-ui-dropdown-menu role="menu"><button class="ui-dropdown__item" role="menuitem">Duplicate</button><button class="ui-dropdown__item" role="menuitem">Archive</button></div></ui-dropdown>',
+  tabs: '<ui-tabs><div class="ui-tabs__list" role="tablist"><button class="ui-tabs__tab" data-ui-tab="overview" role="tab">Overview</button><button class="ui-tabs__tab" data-ui-tab="api" role="tab">API</button></div><div class="ui-tabs__panel" data-ui-tab-panel="overview" role="tabpanel">Framework-independent behavior.</div><div class="ui-tabs__panel" data-ui-tab-panel="api" role="tabpanel">Typed controller contracts.</div></ui-tabs>',
+  tooltip:
+    '<ui-tooltip><button class="ui-button" data-ui-tooltip-trigger aria-describedby="docs-tooltip">Focus or hover</button><span id="docs-tooltip" data-ui-tooltip-content>Helpful context</span></ui-tooltip>',
+  "fade-reveal":
+    '<div class="ui-doc-demo-surface" data-ui-reveal data-ui-visible>Visible state with a reduced-motion fallback.</div>',
+  "text-scramble": '<p class="ui-doc-demo-heading">Built for change.</p>',
+  "magnetic-button":
+    '<button class="ui-button" data-ui-magnetic>Move your pointer around me</button>',
+  "parallax-section":
+    '<div class="ui-doc-demo-surface" data-ui-parallax>Transform-only parallax layer</div>',
+  "animated-gradient":
+    '<div class="ui-doc-demo-gradient" data-ui-animated-gradient>Animated gradient</div>',
+};
+
 await mkdir(join(docsRoot, "components"), { recursive: true });
 for (const [id, name, description, variants, variables] of components) {
   const motion = motionIds.has(id);
-  const html =
-    id === "button"
-      ? '<button class="ui-button" data-variant="outline">Continue</button>'
-      : id === "card"
-        ? '<article class="ui-card"><h2>Card title</h2><p>Portable content.</p></article>'
-        : `<div class="ui-${id}">${name} preview</div>`;
+  const html = previews[id];
+  if (!html) throw new Error(`Missing documentation preview for ${id}.`);
   const react = motion
     ? `import { create${name.replaceAll(" ", "")} } from "@webstyle/motion";`
     : `import { ${name.replaceAll(" ", "")} } from "@webstyle/react";`;

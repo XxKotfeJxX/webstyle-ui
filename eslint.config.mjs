@@ -11,6 +11,7 @@ export default tseslint.config(
       "**/.vitepress/cache/**",
       "**/.vitepress/dist/**",
       "**/.vitepress/.temp/**",
+      ".artifacts/**",
       ".tools/**",
       "playwright-report/**",
       "test-results/**",

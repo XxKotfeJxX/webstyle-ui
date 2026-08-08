@@ -3,7 +3,7 @@
 Focus-managed dialog.
 
 <div class="ui-doc-preview">
-<div class="ui-modal">Modal preview</div>
+<button class="ui-button" id="docs-modal-trigger">Open modal</button><ui-modal trigger="docs-modal-trigger" aria-labelledby="docs-modal-title"><div class="ui-modal__backdrop" data-ui-modal-backdrop></div><section data-ui-modal-content><h2 id="docs-modal-title">Review changes</h2><p>The dialog traps focus and restores it when closed.</p><button class="ui-button" data-ui-modal-close>Close</button></section></ui-modal>
 </div>
 
 ## Installation and imports
@@ -16,7 +16,15 @@ import { Modal } from "@webstyle/react";
 ## Plain HTML
 
 ```html
-<div class="ui-modal">Modal preview</div>
+<button class="ui-button" id="docs-modal-trigger">Open modal</button
+><ui-modal trigger="docs-modal-trigger" aria-labelledby="docs-modal-title"
+  ><div class="ui-modal__backdrop" data-ui-modal-backdrop></div>
+  <section data-ui-modal-content>
+    <h2 id="docs-modal-title">Review changes</h2>
+    <p>The dialog traps focus and restores it when closed.</p>
+    <button class="ui-button" data-ui-modal-close>Close</button>
+  </section></ui-modal
+>
 ```
 
 ## React

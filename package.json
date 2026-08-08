@@ -15,6 +15,7 @@
     "clean": "turbo run clean",
     "dev": "turbo run dev --parallel",
     "docs:validate": "node scripts/validate-docs.mjs && node scripts/validate-templates.mjs",
+    "docs:validate:pages": "node scripts/validate-pages-build.mjs --base /webstyle-ui/",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint . && stylelint \"**/*.css\" --allow-empty-input",

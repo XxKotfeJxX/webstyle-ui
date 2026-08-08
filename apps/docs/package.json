@@ -1,6 +1,6 @@
 {
   "name": "@webstyle/docs",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,9 @@
   },
   "dependencies": {
     "@webstyle/css": "workspace:*",
-    "@webstyle/motion": "workspace:*"
+    "@webstyle/elements": "workspace:*",
+    "@webstyle/motion": "workspace:*",
+    "vue": "^3.5.41"
   },
   "devDependencies": {
     "prettier": "^3.6.2",

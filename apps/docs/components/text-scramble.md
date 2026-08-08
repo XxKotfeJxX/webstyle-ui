@@ -3,7 +3,7 @@
 Cancelable character transition.
 
 <div class="ui-doc-preview">
-<div class="ui-text-scramble">Text Scramble preview</div>
+<p class="ui-doc-demo-heading">Built for change.</p>
 </div>
 
 ## Installation and imports
@@ -17,7 +17,7 @@ import { createTextScramble } from "@webstyle/motion";
 ## Plain HTML
 
 ```html
-<div class="ui-text-scramble">Text Scramble preview</div>
+<p class="ui-doc-demo-heading">Built for change.</p>
 ```
 
 ## React
